@@ -19,7 +19,7 @@
 +.30.172.in-addr.arpa
 +.31.172.in-addr.arpa
 +.52pt.site
-7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 +.acm.org
 +.aidoru-online.me
 +.alpharatio.cc
