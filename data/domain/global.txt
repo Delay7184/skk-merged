@@ -977,6 +977,7 @@ news.ycombinator.com
 +.signal.org
 +.signalusers.org
 +.silca.cc
++.singaporeair.com
 +.sk
 +.sketch.cloud
 +.sketch.com
