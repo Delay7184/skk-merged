@@ -201,6 +201,7 @@ b23.tv
 +.cdngslb.com
 +.cdnjtzy.com
 cdnstatic.tencentcs.com
+challenges.cloudflare-cn.com
 +.changyan.com
 +.chaoxing.com
 +.chaoxingv.com
@@ -370,6 +371,7 @@ dot.pub
 +.gitee.io
 +.godic.net
 +.goofish.com
++.goproxy.cn
 +.gorouter.info
 +.gotokeep.com
 +.gov.cn
@@ -680,6 +682,7 @@ res.viayoo.com
 +.saxyit.com
 +.segmentfault.com
 +.sevencdn.com
++.shangri-la.com
 +.sharepoint.cn
 +.shifen.com
 +.shyhhema.com
