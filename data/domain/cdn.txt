@@ -1631,6 +1631,7 @@ devnull.perfops.net
 +.dget.top
 dh-site.b-cdn.net
 +.digikeyassets.com
+digitalassets.tesla.com
 digitalhub.fifa.com
 +.dilcdn.com
 dims.apnews.com
@@ -2277,6 +2278,7 @@ images.applegamingwiki.com
 +.images.arcpublishing.com
 images.arigatotravel.com
 images.axios.com
+images.barrons.com
 images.bfmtv.com
 images.blackmagicdesign.com
 images.blockscan.com
