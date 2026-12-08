@@ -346,6 +346,7 @@ m1speedtest1.m1net.com.sg
 madvpdspeedtesta.voiped.com
 mars-speedtest.guzel.net.tr
 marseille3.d2m.c2d.liveservices.fr
+mci-rtr1.guwin.us
 mct-speed.twmbroadband.com
 +.measurement-lab.org
 +.measurementlab.net
@@ -561,6 +562,7 @@ ookla.pye.as6453.net
 ookla.radishnetworks.net
 ookla.rbn.gr
 +.ookla.rcp.net
+ookla.services.proxad.net
 ookla.sh.com.tr
 ookla.siditelecom-isp.com.br
 ookla.slewes.ch
@@ -3107,6 +3109,7 @@ st01.mynet.it
 st02.fynncloud.net
 st02.mtnsat.net
 st02.mynet.it
+st02.speedtest.techminds.ca
 st04.mtnsat.net
 st04.mynet.it
 st06.mynet.it
