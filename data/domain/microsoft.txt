@@ -23,7 +23,6 @@
 +.cloudapp.net
 +.cloudappsecurity.com
 +.collaborate.download.prss.microsoft.com
-+.collaborateppe.download.prss.microsoft.com
 +.ctldl.windowsupdate.com
 +.dl.delivery.mp.microsoft.com
 +.docs.com
@@ -48,7 +47,6 @@
 +.msappproxy.net
 +.msauth.net
 +.msauthimages.net
-+.msdn.download.prss.microsoft.com
 +.msdprod-ad.download.prss.microsoft.com
 +.msecnd.net
 +.msedge.net
@@ -103,7 +101,6 @@ res.cdn.office.net
 statics.teams.cdn.office.net
 +.storecorefulfillment.download.prss.microsoft.com
 +.storeedge.microsoft.com
-+.surface.download.prss.microsoft.com
 +.surface.downloads.prss.microsoft.com
 +.svc.ms
 +.sway-cdn.com
