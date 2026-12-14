@@ -100,6 +100,7 @@ gamer-cds.cdn.hinet.net
 gamer2-cds.cdn.hinet.net
 +.googlevideo.com
 hamifans.emome.net
++.happyon.jp
 +.hayabusa.dev
 +.hayabusa.io
 +.hayabusa.media
@@ -118,9 +119,11 @@ hbolb.onwardsmg.com
 +.hbonow.com
 hbounify-prod.evergent.com
 +.himalaya.com
++.hjholdings.jp
 hls-amt.itunes.apple.com
 hls.itunes.apple.com
 +.hulu.com
++.hulu.jp
 +.hulu.tv
 +.hulu.us
 +.huluim.com
