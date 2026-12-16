@@ -2060,6 +2060,7 @@ speedtest.mixam.com.br
 speedtest.mnetplus.in
 +.speedtest.moack.co.kr
 speedtest.mobtelecom.com.br
+speedtest.moklav.co.jp
 speedtest.mornington.ca
 speedtest.moscow.gldn.net
 speedtest.mosline.ru
