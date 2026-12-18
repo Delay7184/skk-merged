@@ -17,7 +17,6 @@
 +.29.172.in-addr.arpa
 +.30.172.in-addr.arpa
 +.31.172.in-addr.arpa
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 +.asusrouter.com
 aterm.me
 console.gl-inet.com

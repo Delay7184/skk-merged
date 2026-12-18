@@ -1,7 +1,6 @@
 *.s3.*.backblazeb2.com
 +.1fichier.com
 +.1fichier.info
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 addins.deepl.com
 +.allawnofs.com
 alpha-gnu-org.ip-connect.vn.ua
