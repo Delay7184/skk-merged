@@ -1865,6 +1865,7 @@ speedtest.igennetworks.in
 speedtest.ihrtelecom.com
 speedtest.il.mycci.net
 speedtest.ilitha.com
+speedtest.ilpt.com
 speedtest.image1tech.net
 speedtest.imais.com.br
 speedtest.imcloud.tw
@@ -2158,6 +2159,7 @@ speedtest.northernaccess.de
 speedtest.norwoodlight.com
 speedtest.novateldigital.com
 speedtest.novatelekom.com.tr
+speedtest.novatio.es
 speedtest.nrbn.ca
 speedtest.nrflvaaa.metronetinc.com
 speedtest.nsxt.eu
