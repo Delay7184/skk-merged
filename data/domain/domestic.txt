@@ -486,6 +486,7 @@ kms.03k.org
 +.ksurl.cn
 +.ksyun.com
 +.ku6.com
++.kuaishou.cn
 +.kuaishou.com
 +.kuaishouzt.com
 +.kugou.com
@@ -714,6 +715,7 @@ res.viayoo.com
 +.soulapp.cn
 +.speedtest.cn
 +.sspai.com
++.ssrcdn.com
 +.staticdn.net
 +.steam.clngaa.com
 +.steam.ksyna.com

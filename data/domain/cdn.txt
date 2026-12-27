@@ -246,6 +246,7 @@ assets.cloudpilot.ai
 assets.cmcmarkets.com
 assets.codeguru.com
 assets.codepen.io
+assets.coderabbit.ai
 assets.coinbase.com
 assets.coingecko.com
 assets.context.ly
@@ -1724,6 +1725,7 @@ eep.io
 +.eggjs.org
 +.ehgt.org
 eightcha.com
++.elfsightcdn.com
 +.els-cdn.com
 embed-audio.cnevids.com
 embed-cloudfront.wistia.com
@@ -2910,6 +2912,7 @@ media.infosec.exchange
 media.inhumanity.com
 media.invisioncic.com
 media.istockphoto.com
+media.jewelfeed.com
 media.karousell.com
 media.kit.com
 media.lantern.io
