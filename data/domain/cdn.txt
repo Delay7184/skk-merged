@@ -4610,6 +4610,7 @@ wall-ui-cdn.p.aws.economist.com
 +.walmartimages.com
 wandi-6402.kxcdn.com
 +.warnermediacdn.com
+watch.tableplus.com
 +.watchlycdn.com
 wcpstatic.microsoft.com
 wctour-images.worldchess.com

@@ -123,6 +123,7 @@ acg.tv
 +.anticheatexpert.com
 +.antpcdn.com
 +.aod.itunes.apple.com
+api.deepseek.com
 app.jianguoyun.com
 app.viayoo.com
 +.appldnld.apple.com
@@ -434,6 +435,7 @@ gstore.val.manlaxy.com
 +.huawei.cn
 +.huawei.com
 +.huaweistatic.com
++.huazhu.com
 +.huolala.cn
 +.huoshan.com
 +.huoshanstatic.com
@@ -445,10 +447,12 @@ gstore.val.manlaxy.com
 +.hwccpc.cn
 +.hwccpc.com
 +.hwht.com
++.hworld.com
 +.hwtrip.com
 +.hwwt8.com
 +.hycdn.cn
 +.hycdn.com
++.hypergryph.com
 i.dell.com
 +.i4.cn
 +.ialicdn.com
@@ -721,6 +725,7 @@ res.viayoo.com
 +.sankuai.com
 +.saxyit.com
 +.segmentfault.com
++.servicewechat.com
 +.sevencdn.com
 +.shangri-la.com
 +.sharepoint.cn
